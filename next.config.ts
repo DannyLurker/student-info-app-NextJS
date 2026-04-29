@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["passably-quartet-distaste.ngrok-free.dev"],
   async redirects() {
     return [
       {
