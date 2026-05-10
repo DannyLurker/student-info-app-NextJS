@@ -4,12 +4,11 @@ export async function POST(req: NextRequest) {
   const body = await req.json();
   const callbackToken = req.headers.get("x-callback-token");
 
-  // Verifikasi apakah benar dari Xendit
+  // Verification: Is it from Xendit?
   if (callbackToken !== process.env.XENDIT_CALLBACK_TOKEN) {
     return new Response("Unauthorized", { status: 401 });
   }
 
-  // Logika saat pembayaran lunas
   if (body.status === "PAID") {
     const externalId = body.external_id;
     console.log(`Pesanan ${externalId} telah LUNAS!`);
