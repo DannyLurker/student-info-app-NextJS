@@ -39,7 +39,7 @@ export const ValuesSection: React.FC = () => {
         <ScrollReveal delay={0}>
           <SectionTitle
             title="Nilai-Nilai Kami"
-            subtitle="Empat pilar utama yang menjadi fondasi dalam setiap aspek pendidikan di YPAB"
+            subtitle="Empat pilar utama yang menjadi fondasi dalam setiap aspek pendidikan di SMK Advent Batam"
           />
         </ScrollReveal>
 

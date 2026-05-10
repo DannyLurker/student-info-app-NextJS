@@ -9,21 +9,21 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "YPAB tidak hanya mengajarkan ilmu pengetahuan, tetapi juga membentuk karakter dan iman saya. Saya bangga menjadi alumni YPAB.",
+      "SMK Advent Batam tidak hanya mengajarkan ilmu pengetahuan, tetapi juga membentuk karakter dan iman saya. Saya bangga menjadi alumni SMK Advent Batam.",
     name: "Sarah Angelina",
     role: "Alumni 2020",
     avatar: "https://ui-avatars.com/api/?name=Sarah+Angelina&background=1E3A8A&color=fff",
   },
   {
     quote:
-      "Sebagai orang tua, saya merasa tenang menitipkan pendidikan anak saya di YPAB. Guru-gurunya sangat peduli dan profesional.",
+      "Sebagai orang tua, saya merasa tenang menitipkan pendidikan anak saya di SMK Advent Batam. Guru-gurunya sangat peduli dan profesional.",
     name: "Budi Santoso",
     role: "Orang Tua Siswa",
     avatar: "https://ui-avatars.com/api/?name=Budi+Santoso&background=2563EB&color=fff",
   },
   {
     quote:
-      "Fasilitas lengkap dan lingkungan yang kondusif membuat belajar menjadi menyenangkan. YPAB adalah tempat terbaik untuk tumbuh.",
+      "Fasilitas lengkap dan lingkungan yang kondusif membuat belajar menjadi menyenangkan. SMK Advent Batam adalah tempat terbaik untuk tumbuh.",
     name: "Daniel Pratama",
     role: "Siswa Kelas 12",
     avatar: "https://ui-avatars.com/api/?name=Daniel+Pratama&background=1E40AF&color=fff",

@@ -20,8 +20,8 @@ const LandingPageNavbar = ({ session }: LandingPageNavbarProps) => {
             {/* Logo */}
             <div className="flex items-center gap-3">
               <img
-                src="/logo-ypab.png"
-                alt="YPAB Scholastic"
+                src="/logo-smk-advent.png"
+                alt="SMK Advent Batam"
                 className="h-10 w-auto object-contain"
               />
               <h1 className="font-bold text-xl tracking-tighter text-[#1D439B]">

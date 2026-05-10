@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
           <ScrollReveal delay={0.1} direction="left">
             <div>
               <p className="text-[#6B7280] text-lg leading-relaxed mb-6">
-                Yayasan Pendidikan Advent Batam (YPAB) adalah lembaga pendidikan
+                SMK Advent Batam adalah lembaga pendidikan
                 Kristen yang telah berdiri sejak tahun 1990-an, memberikan
                 pendidikan berkualitas dari tingkat dasar hingga menengah. Kami
                 percaya bahwa pendidikan yang baik tidak hanya mengutamakan
@@ -80,7 +80,7 @@ export const AboutSection: React.FC = () => {
             <div className="relative h-[400px] md:h-[500px] rounded-2xl overflow-hidden shadow-xl">
               <Image
                 src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80"
-                alt="YPAB School Building"
+                alt="SMK Advent Batam School Building"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"

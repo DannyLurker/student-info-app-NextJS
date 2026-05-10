@@ -48,7 +48,7 @@ export const Navbar: React.FC = () => {
             className="text-white font-bold text-xl md:text-2xl tracking-tight"
             style={{ fontFamily: "var(--font-plus-jakarta)" }}
           >
-            YPAB
+            <img src="/logo-ypab.png" alt="SMK Advent Batam" className="h-12 md:h-16" />
           </a>
 
           {/* Desktop Navigation */}

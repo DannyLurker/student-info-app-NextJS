@@ -64,7 +64,7 @@ const LandingPageHeroSection = () => {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                   <img
                     src="/banner-hero-section.jpeg"
-                    alt="YPAB Students"
+                    alt="SMK Advent Batam Students"
                     className="w-full max-w-[500px] lg:max-w-[550px] object-cover"
                   />
                 </div>

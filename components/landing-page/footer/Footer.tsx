@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
               className="text-2xl font-bold text-white mb-2"
               style={{ fontFamily: "var(--font-plus-jakarta)" }}
             >
-              YPAB
+              SMK Advent
             </h3>
             <p className="text-gray-400 text-sm mb-2">
               Membangun Karakter, Iman, dan Masa Depan

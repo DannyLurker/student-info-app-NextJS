@@ -12,35 +12,33 @@ import { Footer } from "@/components/landing-page/footer/Footer";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://smk-advent.vercel.app"),
-  title: "YPAB | Yayasan Pendidikan Advent Batam - Membangun Karakter, Iman, dan Masa Depan",
+  title:
+    "SMK Advent Batam | Portal Resmi Sekolah & Informasi Siswa",
   description:
-    "Yayasan Pendidikan Advent Batam (YPAB) - Pendidikan Kristen berkualitas dengan fokus pada pembentukan karakter, iman, dan akademik untuk generasi pemimpin masa depan.",
+    "Portal resmi SMK Advent Batam untuk informasi siswa seputar nilai, absensi, dan poin pelanggaran.",
 
   verification: {
     google: "googlec2021259fa231b99",
   },
 
   keywords: [
-    "YPAB",
-    "Yayasan Pendidikan Advent Batam",
-    "sekolah Advent Batam",
-    "pendidikan Kristen Batam",
-    "SD Advent Batam",
-    "SMP Advent Batam",
-    "SMA Advent Batam",
-    "sekolah karakter Batam",
+    "portal siswa SMK Advent Batam",
+    "aplikasi siswa SMK Advent Batam",
+    "login siswa SMK Advent Batam",
+    "sistem informasi siswa SMK Advent Batam",
+    "website siswa SMK Advent Batam",
+    "cara login portal siswa SMK Advent Batam",
   ],
 
   openGraph: {
-    title: "YPAB | Yayasan Pendidikan Advent Batam",
+    title: "SMK Advent Batam | Portal Resmi Sekolah & Informasi Siswa",
     description:
-      "Membangun Karakter, Iman, dan Masa Depan - Pendidikan holistik berlandaskan nilai Kristiani",
+      "Portal resmi SMK Advent Batam untuk informasi siswa seputar nilai, absensi, dan poin pelanggaran.",
     url: "https://smk-advent.vercel.app",
-    siteName: "Yayasan Pendidikan Advent Batam",
+    siteName: "SMK Advent Batam",
     type: "website",
   },
 };
-
 export default function HomePage() {
   return (
     <main className="min-h-screen">
